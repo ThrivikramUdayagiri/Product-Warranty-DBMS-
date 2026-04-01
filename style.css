@@ -1,0 +1,75 @@
+body{
+  margin: 0px;
+  width: 100vw;
+}
+nav{
+  margin: 0px;
+  background-color: black;
+  color: white;
+  height: 80%;
+  
+}
+p{
+  margin: 0px;
+}
+img{
+  border-radius: 15px;
+  height: 70px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: black;
+  padding: 10px 20px;
+  color: white;
+}
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 55px;
+}
+.menu li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  padding: 15px;
+}
+.menu li a:hover {
+  padding: 15px;
+  background-color: white;
+  opacity: 80%;
+  color: black;
+  border-radius: 15px;
+}
+h4{
+  padding: 20px 0px 20px 70px;
+}
+input{
+  border: black solid 2px;
+  border-radius: 5px;
+  padding: 10px;
+  width: 500px;
+}
+input:hover{
+  background-color: red;
+  border-color: #3b9ff6;
+  color: white;
+  transition: 0.3s ease;
+}
+input:hover::placeholder{
+  color: white;
+}
+select{
+  border: black solid 2px;
+  border-radius: 2px;
+  padding: 10px;  
+}
+footer{
+  background-color: grey;
+  padding: 5%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 70%;
+  margin: 0px;
+} 
